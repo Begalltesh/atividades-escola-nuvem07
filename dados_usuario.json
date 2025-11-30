@@ -1,0 +1,9 @@
+{
+    "nome": "João Silva",
+    "idade": 30,
+    "cidade": "Belo Horizonte",
+    "hobbies": [
+        "Futebol",
+        "Leitura"
+    ]
+}
